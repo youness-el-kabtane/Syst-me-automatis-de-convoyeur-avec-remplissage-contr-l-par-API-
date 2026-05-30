@@ -1,5 +1,5 @@
 # Système automatisé de convoyeur avec remplissage contrôlé par API
----
+
 ## Abstract
 - Ce projet consiste à réaliser un système automatisé basé sur un convoyeur avec un système de remplissage contrôlé par un API.
 - Le moteur du convoyeur est commandé par deux relais en pont en H pour changer le sens de rotation.
@@ -9,6 +9,7 @@
 
 ## Cahier des Charges
 ![Alt Text](https://github.com/youness-el-kabtane/Syst-me-automatis-de-convoyeur-avec-remplissage-contr-l-par-API-/blob/ecf393c4bb2b50b2dd989ef500713aa4652db7d4/image/Picture5.png)
+
 **Le système doit répondre aux exigences suivantes**
 
 - Assurer le transport automatique des objets à l’aide d’un convoyeur motorisé.
